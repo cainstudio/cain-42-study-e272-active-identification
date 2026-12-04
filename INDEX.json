@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e272-active-identification-2026-11-25",
+  "seal": "OMEGA-000000225",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T13:37:47Z",
+  "sealed_merkle_root": "4c97b9d8bee45ce1adca8b6b829c3184ab9134e7f8449c204a2d2360c98ba72b",
+  "root_matches": true,
+  "study_verdict": "ACTIVE_STRUCTURE_IDENTIFICATION_SUPPORTED"
+ }
+]
